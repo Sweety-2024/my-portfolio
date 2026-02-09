@@ -1,0 +1,21 @@
+.port{
+  width: 250px;
+  height: 400px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.pics{
+    width: 300px;
+  height: 230px;
+  border-radius: 8px;
+  object-fit: cover;
+  border-radius: 10px;
+  
+}
+.logo{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    
+}
